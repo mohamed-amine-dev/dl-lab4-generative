@@ -1,0 +1,15 @@
+torch>=2.6
+torchvision>=0.21
+numpy
+pandas
+matplotlib
+scikit-learn
+scipy
+pillow
+kaggle
+kagglehub
+jupyter
+nbconvert
+nbformat
+ipykernel
+pypdf

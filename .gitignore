@@ -1,0 +1,25 @@
+# Environments / caches
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Data (downloaded, never committed)
+data/
+
+# Large model checkpoints (small result arrays are kept)
+*.pt
+*.pth
+*.ckpt
+
+# Secrets
+.kaggle/
+kaggle.json
+access_token
+*.token
+
+# Logs
+*.log
+install.log
+install.err
